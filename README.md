@@ -2,6 +2,10 @@
 
 An AI agent skill for refining scholarly writing into natural, precise, and publication-appropriate prose without compromising scientific accuracy or the author's voice.
 
+# Links
+for more tools, skills, books, etc. please follow us:
+https://t.me/AISpecialists_ir
+
 ## Features
 
 - Removes robotic phrasing, repetitive sentence patterns, unnecessary jargon, and generic AI-style expressions.
